@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Registration Form</title>
+        <link rel="stylesheet" href="style.css">
+        <script src=“main.js”></script>
+    </head>
+    <body>
+        <div class="container">
+            <h1 class="title">Student Registration Form</h1>
+            <form id="registrationForm">
+                <div class="input-box">
+                    <label>FIRST NAME</label>
+                    <input type="text" placeholder="Enter your first name" maxlength="25" required autofocus>
+                </div>
+                <div class="input-box">
+                    <label>LAST NAME</label>
+                    <input type="text" placeholder="Enter your last name" maxlength="25" required>
+                </div>
+                <div class="input-box full-width">
+                    <label>EMAIL ID</label>
+                    <input type="email" placeholder="Enter your email id" required>
+                </div>
+                <div class="input-box">
+                    <label>MOBILE NUMBER</label>
+                    <input type="tel" pattern="[0-9]{10}" placeholder="Enter 10 digit number" required>
+                </div>
+                <div class="input-box">
+                    <label>DATE OF BIRTH</label>
+                    <input type="date" required>
+                </div>
+                <div class="input-box full-width">
+                    <label>ADDRESS</label>
+                    <textarea placeholder="Enter your address"></textarea>
+                </div>
+                <div class="input-box">
+                    <label>CITY</label>
+                    <input type="text" placeholder="Enter your city name" maxlength="25" required>
+                </div>
+                <div class="input-box">
+                    <label>PIN CODE</label>
+                    <input type="text" pattern="[0-9]{6}" placeholder="Enter 6 digit pin code" required>
+                </div>
+                <div class="input-box">
+                    <label>STATE</label>
+                    <input type="text" placeholder="Enter your state name" maxlength="25" required>
+                </div>
+                <div class="input-box">
+                    <label>COUNTRY</label>
+                    <input type="text" value="India" readonly>
+                </div>
+                <div class="input-box full-width">
+                    <label>GENDER</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender"> Male</label>
+                        <label><input type="radio" name="gender"> Female</label>
+                        <label><input type="radio" name="gender"> Other</label>
+                    </div>
+                </div>
+                <div class="input-box full-width">
+                    <label>HOBBIES</label>
+                    <div class="checkbox-group full-width">
+                        <label><input type="checkbox"> Playing</label>
+                        <label><input type="checkbox"> Drawing</label>
+                        <label><input type="checkbox"> Singing</label>
+                        <label><input type="checkbox"> Dancing</label>
+                        <label><input type="checkbox"> Reading</label>
+                    </div>
+                    <div class="input-box" >
+                        <input type="text" placeholder="Enter if any" maxlength="25">
+                    </div>
+                </div>
+                <div class="input-box full-width">
+                    <label>QUALIFICATIONS</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox"> 10th</label>
+                        <label><input type="checkbox"> Intermediate</label>
+                        <label><input type="checkbox"> UG</label>
+                        <label><input type="checkbox"> PG</label>
+                        <label><input type="checkbox"> PhD</label>
+                    </div>
+                </div>
+                <div class="input-box full-width">
+                    <label>COURSES APPLIED</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="course"> BCA</label>
+                        <label><input type="radio" name="course"> B.Com</label>
+                        <label><input type="radio" name="course"> B.Sc</label>
+                        <label><input type="radio" name="course"> BA</label>
+                        <label><input type="radio" name="course"> MCA</label>
+                        <label><input type="radio" name="course"> M.Com</label>
+                        <label><input type="radio" name="course"> M.Sc</label>
+                        <label><input type="radio" name="course"> MA</label>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button type="submit" class="submit-btn">Submit</button>
+                    <button type="reset" class="reset-btn">Reset</button>
+                </div>
+                <div class="message" id="successMessage">
+                    Registration Submitted Successfully!
+                </div>
+            </form>
+        </div>
+    </body>
+</html>
